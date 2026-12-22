@@ -1,0 +1,8 @@
+key,en,ja,zh_TW
+MENU_PLAY,Play,プレイ,開始遊戲
+MENU_PLAY,Play again,もう一度,再玩一次
+HUD_SCORE,"Score: {score}",スコア：{score},分數：{points}
+HUD_HP,"HP %d / %d",HP %d,生命值 %d / %d
+TIP_SAVE,"[b]Save[/b] your game","[b]セーブ[/b]しよう",儲存你的软体設定，质量很好.
+EMPTY_JA,Settings,,設定
+GREETING,Hello {name}!,こんにちは {name}！,你好 {name}！

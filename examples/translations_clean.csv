@@ -1,0 +1,4 @@
+key,en,ja,zh_TW
+MENU_PLAY,Play,プレイ,開始遊戲
+HUD_SCORE,"Score: {score}",スコア：{score},分數：{score}
+GREETING,Hello {name}!,こんにちは {name}！,你好 {name}！
